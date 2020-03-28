@@ -1,0 +1,1 @@
+The server uses [pm2](https://pm2.keymetrics.io/) to make it a 24/7 server rather than one that has to be manually started.
