@@ -1,1 +1,1 @@
-Welcome to the pill-pal-server wiki!
+Welcome to the PillPal Server wiki! Check the sidebar for guides on various server things.
