@@ -4,7 +4,7 @@
 2. Launch MySQL Workbench
 3. Click the plus sign next to "MySQL Connections"
 4. Click on the drop-down menu for "Connection Method" and select "Standard TCP/IP over SSH"
-5. Fill out the following sections based on the info in our Google Drive MySQL Document
+5. Fill out the following sections
   - Connection Name
   - SSH Hostname
   - SSH Username
