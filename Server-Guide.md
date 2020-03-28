@@ -13,5 +13,6 @@ Visit https://pillpal-app.de/ to view the server at the domain. Note that it wil
 * `npm install` // may be necessary after executing `git pull`
 * `pm2 list` // list servers that are currently running
 * `pm2 restart pillpal` // restarts the server
+* `pm2 monitor pillpal` // monitor the server
 * `pm2 start src/server.js --name pillpal --watch` // start server
 * `pm2 delete pillpal` // delete server
