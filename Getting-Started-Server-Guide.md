@@ -1,1 +1,14 @@
+### Overview
 The server uses [pm2](https://pm2.keymetrics.io/) to make it a 24/7 server rather than one that has to be manually started.
+
+### How to Open Server in Terminal
+1. Launch PuTTY
+2. Login to session
+3. Type `cd /shared/pill-pal-server
+
+### Common Server Commands
+* `npm install` // may be necessary after executing `git pull`
+* `pm2 list` // list servers that are currently running
+* `pm2 restart pillpal` // restarts the server
+* `pm2 start src/server.js --name pillpal --watch` // start server
+* `pm2 delete pillpal` // delete server
