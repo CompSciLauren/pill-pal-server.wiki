@@ -4,7 +4,7 @@ The server uses [pm2](https://pm2.keymetrics.io/) to make it a 24/7 server rathe
 ### How to Open Server in Terminal
 1. Launch PuTTY
 2. Login to session
-3. Type `cd /shared/pill-pal-server
+3. Type `cd /shared/pill-pal-server`
 
 ### Common Server Commands
 * `npm install` // may be necessary after executing `git pull`
